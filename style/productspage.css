@@ -1,0 +1,57 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+
+#productsPageHed {
+  background-color: #6D72C3;
+  text-align: center;
+  padding: 20px 0;
+}
+
+#productsPageHed h1{
+  color: white;
+}
+
+#productsPageHed p {
+  color: rgb(223, 220, 220);
+}
+
+#featured {
+    text-align: center;
+    padding: 10px 40px 50px 40px;
+    background-color: #fffafa;
+}
+
+#featured .pro {
+    margin-top: 15px;
+}
+
+#pages {
+  background-color: #fffafa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 15px;
+}
+
+#pages button {
+  margin-left: 10px;
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  border: none;
+  color: #fff;
+  background-color: #3b82f6;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#pages button:hover{
+  color: #3b82f6;
+  background-color:#fff;
+}
+
